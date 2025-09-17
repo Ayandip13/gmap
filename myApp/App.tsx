@@ -5,12 +5,19 @@ import { NavigationContainer } from "@react-navigation/native";
 
 const App = () => {
   return (
-    <NavigationContainer>
-      <TabNavigation />
-    </NavigationContainer>
+    <View style={styles.container}>
+      <NavigationContainer>
+        <TabNavigation />
+      </NavigationContainer>
+    </View>
   );
 };
 
 export default App;
 
-const styles = StyleSheet.create({});
+const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    backgroundColor: "#fff",
+  },
+});
